@@ -8,18 +8,18 @@
       "buyTarget": 1220,
       "startChecking": "2027-01-15",
       "buyWindowEnd": "2027-06-01",
-      "notes": "Swiss Alps 100 · Main $1,386 all-AA via PHL, 8:40a out (flat vs 12/7; 7:30a out $1,310, flat) (Google airline-direct, 12/8) · $183 cheaper than Aug 14 on both 8:40a and 7:30a · BA Standard $1,215 also changeable (10/23) · pay cash: award only if saver ≤ ~69k miles",
+      "notes": "Swiss Alps 100 · Main $1,386 all-AA via PHL, 8:40a out (flat vs 12/8; 7:30a out $1,310, flat) (Google airline-direct, 12/9) · only $70 cheaper than Aug 14 now (was $183) · BA Standard $1,215 also changeable (10/23) · pay cash: award only if saver ≤ ~69k miles",
       "trackUrl": "https://www.google.com/travel/flights?q=Flights%20from%20DFW%20to%20ZRH%20on%202027-08-04%20through%202027-08-11"
     },
     {
       "route": "DFW ⇄ ZRH",
       "dates": "Aug 4–14, 2027",
       "type": "buy",
-      "currentPrice": 1569,
+      "currentPrice": 1456,
       "buyTarget": 1290,
       "startChecking": "2027-01-15",
       "buyWindowEnd": "2027-06-01",
-      "notes": "Swiss Alps 100 · Main $1,569 all-AA via PHL, 8:40a out (7:30a out $1,493; both flat vs 12/7) (Google airline-direct, 12/8) · $183 more than Aug 11 (same on 7:30a) · nicer return (7:15a ZRH, 1h30 LHR) is $1,802+ as one ticket (11/16) · pay cash: award only if saver ≤ ~78k miles",
+      "notes": "Swiss Alps 100 · Main $1,456 all-AA via PHL, 8:40a out (7:30a out $1,380; both −$113 vs 12/8, return fare dropped) (Google airline-direct, 12/9) · $70 more than Aug 11 (same on 7:30a) · nicer return (7:15a ZRH, 1h30 LHR) is $1,802+ as one ticket (11/16) · pay cash: award only if saver ≤ ~73k miles",
       "trackUrl": "https://www.google.com/travel/flights?q=Flights%20from%20DFW%20to%20ZRH%20on%202027-08-04%20through%202027-08-14"
     },
     {
@@ -41,7 +41,7 @@
       "bookedPrice": 839,
       "startChecking": "2026-10-19",
       "buyWindowEnd": "2027-06-08",
-      "notes": "Booked Main $839 · conf FTRGTQ · expensed · 12/8 AA 20 Main $854 (Basic $734) — no drop · changes allowed: if Main drops, rebook same flights on aa.com for trip credit",
+      "notes": "Booked Main $839 · conf FTRGTQ · expensed · 12/9 AA 20 Main $854 (Basic $734) — no drop · changes allowed: if Main drops, rebook same flights on aa.com for trip credit",
       "lounges": [
         {
           "ap": "DFW",
@@ -64,12 +64,12 @@
       "route": "GVA → DFW",
       "dates": "Jul 5, 2027",
       "type": "reprice",
-      "currentPrice": 549,
+      "currentPrice": 550,
       "buyTarget": 505,
       "bookedPrice": 552,
       "startChecking": "2026-10-19",
       "buyWindowEnd": "2027-06-21",
-      "notes": "Booked Main $552 · conf 2G47J6 · expensed · 12/8 same flights Main $549 / CHF 470 (Basic $461) — $3 under paid (FX; CHF flat) → rebook alert · changes allowed: if Main drops, rebook same flights on aa.com for trip credit",
+      "notes": "Booked Main $552 · conf 2G47J6 · expensed · 12/9 same flights Main $550 / CHF 470 (Basic $462) — $2 under paid (FX; CHF flat) → rebook alert · changes allowed: if Main drops, rebook same flights on aa.com for trip credit",
       "lounges": [
         {
           "ap": "GVA",
