@@ -86,6 +86,17 @@
         }
       ],
       "trackUrl": "https://www.google.com/travel/flights?q=Flights%20from%20GVA%20to%20DFW%20on%202027-07-05%20oneway"
+    },
+    {
+      "route": "DFW ⇄ SGU",
+      "dates": "Mar 4–7, 2027",
+      "type": "buy",
+      "currentPrice": 762,
+      "buyTarget": 690,
+      "startChecking": "2026-12-15",
+      "buyWindowEnd": "2027-02-15",
+      "notes": "Spartan Zion (Sand Hollow, Hurricane UT, Mar 6–7) · Main $762 AA nonstops Thu 8:33p out / Sun 11:13a back (Google airline-direct, 12/15) · Sun 8:25a back is $358 · LAS alt Main $643 (+2h drive each way)",
+      "trackUrl": "https://www.google.com/travel/flights?q=Flights%20from%20DFW%20to%20SGU%20on%202027-03-04%20through%202027-03-07"
     }
   ],
   "booked": [
