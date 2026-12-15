@@ -95,7 +95,18 @@
       "buyTarget": 610,
       "startChecking": "2026-12-15",
       "buyWindowEnd": "2027-02-15",
-      "notes": "Spartan Zion (Sand Hollow, Hurricane UT · racing Sun) · Main $678 AA Thu 8:33p nonstop out / Sun 6:09p SGU via PHX (25m) → 11:34p DFW (Google airline-direct, 12/15) · LAS alt Main $643: Sun 4:52p nonstop → 9:44p, +2h drive each way",
+      "notes": "Spartan Zion (Sand Hollow, Hurricane UT · racing Sun) · safe return · Main $678 AA Thu 8:33p nonstop out / Sun 6:09p SGU via PHX (25m) → 11:34p DFW (Google airline-direct, 12/15) · LAS alt Main $643: Sun 4:52p nonstop → 9:44p, +2h drive each way",
+      "trackUrl": "https://www.google.com/travel/flights?q=Flights%20from%20DFW%20to%20SGU%20on%202027-03-04%20through%202027-03-07"
+    },
+    {
+      "route": "DFW ⇄ SGU",
+      "dates": "Mar 4–7, 2027",
+      "type": "buy",
+      "currentPrice": 762,
+      "buyTarget": 690,
+      "startChecking": "2026-12-15",
+      "buyWindowEnd": "2027-02-15",
+      "notes": "Spartan Zion · fast return if 7am elite wave done by ~9 · Main $762 AA nonstops Thu 8:33p out / Sun 11:13a SGU → 2:57p DFW (Google airline-direct, 12/15) · $84 more than 6:09p · book only if on-site parking",
       "trackUrl": "https://www.google.com/travel/flights?q=Flights%20from%20DFW%20to%20SGU%20on%202027-03-04%20through%202027-03-07"
     }
   ],
