@@ -8,7 +8,7 @@
       "buyTarget": 1220,
       "startChecking": "2027-01-15",
       "buyWindowEnd": "2027-06-01",
-      "notes": "Swiss Alps 100 · Main $1,289 all-AA via PHL, 8:40a out (flat vs 12/15; 7:30a out Main not rechecked) (Google airline-direct, 12/16) · $183 cheaper than Aug 14 · BA Standard $1,215 also changeable (10/23) · pay cash: award only if saver ≤ ~64k miles",
+      "notes": "Swiss Alps 100 · Main $1,289 all-AA via PHL, 8:40a out (flat vs 12/16; 7:30a out also $1,289) (Google airline-direct, 12/17) · $183 cheaper than Aug 14 · BA Standard $1,215 also changeable (10/23) · pay cash: award only if saver ≤ ~64k miles",
       "trackUrl": "https://www.google.com/travel/flights?q=Flights%20from%20DFW%20to%20ZRH%20on%202027-08-04%20through%202027-08-11"
     },
     {
@@ -19,7 +19,7 @@
       "buyTarget": 1290,
       "startChecking": "2027-01-15",
       "buyWindowEnd": "2027-06-01",
-      "notes": "Swiss Alps 100 · Main $1,472 all-AA via PHL, 8:40a out (−$101 vs 12/15) (Google airline-direct, 12/16) · $183 more than Aug 11 · nicer return (7:15a ZRH, 1h30 LHR) is $1,802+ as one ticket (11/16) · pay cash: award only if saver ≤ ~74k miles",
+      "notes": "Swiss Alps 100 · Main $1,472 all-AA via PHL, 8:40a out (flat vs 12/16) (Google airline-direct, 12/17) · $183 more than Aug 11 · nicer return (7:15a ZRH, 1h30 LHR) is $1,802+ as one ticket (11/16) · pay cash: award only if saver ≤ ~74k miles",
       "trackUrl": "https://www.google.com/travel/flights?q=Flights%20from%20DFW%20to%20ZRH%20on%202027-08-04%20through%202027-08-14"
     },
     {
@@ -41,7 +41,7 @@
       "bookedPrice": 839,
       "startChecking": "2026-10-19",
       "buyWindowEnd": "2027-06-08",
-      "notes": "Booked Main $839 · conf FTRGTQ · expensed · 12/16 AA 20 Main $869 (Basic $749) — no drop (flat vs 12/15) · changes allowed: if Main drops, rebook same flights on aa.com for trip credit",
+      "notes": "Booked Main $839 · conf FTRGTQ · expensed · 12/17 AA 20 Main $869 (Basic $749) — no drop (flat vs 12/16) · changes allowed: if Main drops, rebook same flights on aa.com for trip credit",
       "lounges": [
         {
           "ap": "DFW",
@@ -64,12 +64,12 @@
       "route": "GVA → DFW",
       "dates": "Jul 5, 2027",
       "type": "reprice",
-      "currentPrice": 556,
+      "currentPrice": 557,
       "buyTarget": 505,
       "bookedPrice": 552,
       "startChecking": "2026-10-19",
       "buyWindowEnd": "2027-06-21",
-      "notes": "Booked Main $552 · conf 2G47J6 · expensed · 12/16 same flights Main $556 / CHF 485 (Basic $470) — $4 over paid (−$1 vs 12/15, FX) · no drop · changes allowed: if Main drops, rebook same flights on aa.com for trip credit",
+      "notes": "Booked Main $552 · conf 2G47J6 · expensed · 12/17 same flights Main $557 / CHF 485 (Basic $471) — $5 over paid (+$1 vs 12/16, FX) · no drop · changes allowed: if Main drops, rebook same flights on aa.com for trip credit",
       "lounges": [
         {
           "ap": "GVA",
@@ -95,18 +95,18 @@
       "buyTarget": 610,
       "startChecking": "2026-12-15",
       "buyWindowEnd": "2027-02-15",
-      "notes": "Spartan Zion (Sand Hollow, Hurricane UT · racing Sun) · safe return · Main $678 AA Thu 8:33p nonstop out / Sun 6:09p SGU via PHX (25m) → 11:34p DFW (Google airline-direct, 12/16, flat) · LAS alt Main $643: Sun 4:52p nonstop → 9:44p, +2h drive each way",
+      "notes": "Spartan Zion (Sand Hollow, Hurricane UT · racing Sun) · safe return · Main $678 AA Thu 8:33p nonstop out / Sun 6:09p SGU via PHX (25m) → 11:34p DFW (Google airline-direct, 12/17, flat) · LAS alt Main $643: Sun 4:52p nonstop → 9:44p, +2h drive each way",
       "trackUrl": "https://www.google.com/travel/flights?q=Flights%20from%20DFW%20to%20SGU%20on%202027-03-04%20through%202027-03-07"
     },
     {
       "route": "DFW ⇄ SGU",
       "dates": "Mar 4–7, 2027",
       "type": "buy",
-      "currentPrice": 762,
+      "currentPrice": 662,
       "buyTarget": 690,
       "startChecking": "2026-12-15",
       "buyWindowEnd": "2027-02-15",
-      "notes": "Spartan Zion · fast return if 7am elite wave done by ~9 · Main $762 AA nonstops Thu 8:33p out / Sun 11:13a SGU → 2:57p DFW (Google airline-direct, 12/16, flat) · $84 more than 6:09p · book only if on-site parking",
+      "notes": "Spartan Zion · fast return if 7am elite wave done by ~9 · Main $662 AA nonstops Thu 8:33p out / Sun 11:13a SGU → 2:57p DFW (Google airline-direct, 12/17, −$100 vs 12/16) · BUY: under $690 target · now $16 cheaper than 6:09p · book only if on-site parking",
       "trackUrl": "https://www.google.com/travel/flights?q=Flights%20from%20DFW%20to%20SGU%20on%202027-03-04%20through%202027-03-07"
     }
   ],
